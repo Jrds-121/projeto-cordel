@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+* { 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --fonte1: 'Sriracha', cursive;
+    --fonte2: 'Passion One', cursive;
+}
+
+
+header {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+header > h1 {
+    padding-top: 50px;
+    font-family: var(--fonte2);
+    font-size: 6vw;
+    min-width: 80px;
+}
+
+header > p {
+    padding-bottom: 50px;
+}
+
+
+header a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+    line-height: 3rem;
+    padding-left: 30px;
+    font-family: var(--fonte1);
+    font-size: 25px;
+}
+
+section > p {
+    padding-bottom: 4rem;
+}
+
+.normal {
+    background-color: white;
+    
+}
+
+
+
+.td {
+    width: 400px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.388);
+}
+
+.imagem1 {
+    background-image: url('imagens/background001.jpg');
+    background-position: center right;
+    background-size: cover;
+    background-attachment: fixed;
+    box-shadow: inset 0px 0px 20px rgba(0, 0, 0, 0.655);
+}
+
+.imagem2 {
+    background-image: url('imagens/background002.jpg');
+    background-position: center right;
+    background-size: cover;
+    background-attachment: fixed;
+    box-shadow: inset 0px 0px 20px rgba(0, 0, 0, 0.655);
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer > p {
+    font-family: Arial, Helvetica, sans-serif;
+}
